@@ -1,0 +1,25 @@
+Metadata-Version: 2.4
+Name: risk-aware-dispatch-agent
+Version: 0.1.0
+Summary: Add your description here
+Requires-Python: >=3.13
+Description-Content-Type: text/markdown
+Requires-Dist: redis>=5.0.0
+Requires-Dist: pyyaml>=6.0
+Requires-Dist: pydantic-settings>=2.0
+Requires-Dist: simbench>=1.6.2
+Requires-Dist: pandapower>=3.4.0
+Requires-Dist: pandas>=2.3.3
+Requires-Dist: numba>=0.65.1
+Requires-Dist: autograd>=1.8.0
+Requires-Dist: cdist>=7.0.0
+Requires-Dist: cython>=3.2.4
+Requires-Dist: matplotlib>=3.10.9
+Requires-Dist: nuitka>=4.1.1
+Requires-Dist: numba>=0.65.1
+Requires-Dist: openpyxl>=3.1.5
+Requires-Dist: pandapower>=3.4.0
+Requires-Dist: pymanopt>=2.2.1
+Requires-Dist: pyomo>=6.10.0
+Requires-Dist: scipy>=1.16.3
+Requires-Dist: setuptools>=82.0.1
